@@ -1,54 +1,71 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,100:5267ed&height=200&section=header&text=Pranav%20Koli&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Python%20Django%20Developer%20%7C%20React%20%7C%20GenAI&descSize=20&descAlignY=60" alt="Pranav Koli" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=230&section=header&text=PRANAV%20KOLI&fontSize=58&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Python%20%C2%B7%20Django%20%C2%B7%20React%20%C2%B7%20GenAI&descSize=22&descColor=a78bfa&descAlignY=58" alt="Pranav Koli" width="100%"/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=5267ED&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Pranav+(Omy)+%F0%9F%91%8B;Python+%2B+Django+REST+Framework+developer;Building+LLM+apps+with+the+Gemini+API;Learning+RAG+%26+AI+agents;Open+to+Python+Django+roles+in+Pune" alt="Typing SVG" />
+<a href="https://github.com/Pranav-Koli-2003">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=700&height=45&lines=%3E+Hi%2C+I'm+Pranav+(Omy)+%F0%9F%91%8B;%3E+Python+Django+Developer;%3E+REST+APIs+secured+with+JWT;%3E+React+(Vite)+frontends;%3E+Building+LLM+apps+with+the+Gemini+API;%3E+Open+to+Python+Django+roles" alt="Typing animation" />
 </a>
 
-<br/>
+<br/><br/>
 
 <a href="https://www.linkedin.com/in/pranav-koli/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:pranavkoli9697@gmail.com"><img src="https://img.shields.io/badge/Email-8b5cf6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://github.com/Pranav-Koli-2003?tab=repositories"><img src="https://img.shields.io/badge/Repositories-5267ed?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
+<a href="mailto:pranavkoli9697@gmail.com"><img src="https://img.shields.io/badge/Email-a78bfa?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/Pranav-Koli-2003?tab=repositories"><img src="https://img.shields.io/badge/Repositories-302b63?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
+<img src="https://komarev.com/ghpvc/?username=Pranav-Koli-2003&label=Profile%20Views&color=7c3aed&style=for-the-badge" alt="Profile views"/>
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8b5cf6,100:22d3ee&height=3" width="100%" alt=""/>
 
 ## 👨‍💻 About Me
 
-I'm a **Computer Science Engineering graduate** and **full-stack developer** from **Kolhapur, Maharashtra**, and I'm looking for a **Python Django Developer** role in **Pune**.
+```bash
+pranav@koli:~$ cat about.txt
+
+name        : Pranav Koli (Omy)
+role        : Full-Stack Developer (Python / Django / React)
+education   : Computer Science Engineering graduate
+location    : Kolhapur, Maharashtra
+backend     : Django · Django REST Framework · JWT (SimpleJWT)
+frontend    : React (Vite) · Axios · React Router
+genai       : Gemini API · prompt engineering · RAG
+status      : 🟢 Open to Python Django Developer roles
+```
 
 - 🐍 I build backend APIs with **Django** and **Django REST Framework**, secured with **JWT authentication**
 - ⚛️ I build frontends with **React (Vite)**
 - 🤖 I'm moving into **GenAI / LLM application engineering**: Gemini API, prompt engineering, RAG
 - 📦 I've built 4 full web applications: pharmacy billing, a college portal, a results system and an AI chat app
-- 📍 Open to relocate to **Pune**
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8b5cf6,100:22d3ee&height=3" width="100%" alt=""/>
 
 ## 🛠️ Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,django,react,js,html,css,vite,sqlite,git,github,linux,vscode&perline=12" alt="Tech stack icons"/>
+<img src="https://skillicons.dev/icons?i=python,django,react,js,html,css,vite,sqlite,git,github,linux,vscode&perline=12&theme=dark" alt="Tech stack icons"/>
 
 </div>
 
+<br/>
+
 | Area | Technologies |
 |------|--------------|
-| **Languages** | Python, JavaScript (ES6+), SQL, C, C++ |
-| **Backend** | Django, Django ORM, Django REST Framework, SimpleJWT, REST API design |
-| **Frontend** | React.js (Vite), React Router, Axios, HTML5, CSS3 |
-| **GenAI / LLM** | Gemini API (google-genai SDK), system prompts, temperature control, few-shot / chain-of-thought / ReAct prompting, structured JSON output |
-| **Tools** | Git, GitHub, VS Code, Linux (Ubuntu), SQLite |
+| 🧠 **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
+| ⚙️ **Backend** | ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![DRF](https://img.shields.io/badge/Django_REST_Framework-A30000?style=flat-square&logo=django&logoColor=white) ![JWT](https://img.shields.io/badge/SimpleJWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) ![REST](https://img.shields.io/badge/REST_API_design-5267ed?style=flat-square) |
+| 🎨 **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Axios](https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
+| 🤖 **GenAI / LLM** | ![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Prompting](https://img.shields.io/badge/Few--shot_·_Chain--of--Thought_·_ReAct-302b63?style=flat-square) ![JSON](https://img.shields.io/badge/Structured_JSON_output-302b63?style=flat-square) ![Prompts](https://img.shields.io/badge/System_prompts_·_Temperature-302b63?style=flat-square) |
+| 🧰 **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![Linux](https://img.shields.io/badge/Linux_(Ubuntu)-E95420?style=flat-square&logo=ubuntu&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) |
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8b5cf6,100:22d3ee&height=3" width="100%" alt=""/>
 
 ## 🚀 Featured Projects
 
-### 🤖 AskOmy AI: Full-Stack AI Chat Application
+<table>
+<tr>
+<td colspan="3" valign="top">
+
+### 🤖 AskOmy AI: Full-Stack AI Chat Application ⭐
 
 A multi-chat AI assistant where every user has their own chats, history and AI settings.
 
@@ -62,21 +79,25 @@ A multi-chat AI assistant where every user has their own chats, history and AI s
 
 [🔗 Backend repo](https://github.com/Pranav-Koli-2003/askomy-chat-ai-backend) · [🔗 Frontend repo](https://github.com/Pranav-Koli-2003/askomy-chat-ai-frontend)
 
----
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 
-### 💊 Medical Shop Management System
+### 💊 Medical Shop Management
 
 A pharmacy billing and inventory system for multiple shops.
 
-- 🏪 Separate login per shop, with each shop's data kept apart and a subscription start/end date check
-- 🧾 Purchase and sales billing with GSTIN and CGST / SGST tax details
+- 🏪 Separate login per shop, data kept apart, subscription date check
+- 🧾 Purchase and sales billing with GSTIN and CGST / SGST
 - 📦 Batch-wise stock with expiry tracking
-- ⏰ Alerts for expired and near-expiry medicines (3, 6 and 8 month windows)
-- 📈 Billing history and profit reports for 1, 3 and 6 months
+- ⏰ Expired and near-expiry alerts (3, 6, 8 months)
+- 📈 Profit reports for 1, 3 and 6 months
 
-`Python` `Django` `SQL` `HTML/CSS/JavaScript`
+`Python` `Django` `SQL` `HTML/CSS/JS`
 
----
+</td>
+<td width="33%" valign="top">
 
 ### 🏫 VTC College Website
 
@@ -84,13 +105,14 @@ An institutional website for a college with 10 degree and diploma branches.
 
 - 🌐 26 data models and 119 URL routes
 - 🔑 Admin and Staff portals with session-based access control
-- 📰 Manage news, academic calendars, syllabus, placements, grievances and media
+- 📰 Manage news, calendars, syllabus, placements, grievances and media
 
-`Python` `Django` `HTML/CSS/JavaScript` `SQL`
+`Python` `Django` `HTML/CSS/JS` `SQL`
 
----
+</td>
+<td width="33%" valign="top">
 
-### 🎓 Result Management System
+### 🎓 Result Management
 
 A result portal for students, faculty and admins.
 
@@ -100,49 +122,35 @@ A result portal for students, faculty and admins.
 
 `Python` `Django` `SQL` `tablib` `django-import-export`
 
----
+</td>
+</tr>
+</table>
 
-## 🧠 GenAI / LLM Learning Roadmap
-
-| Phase | Topic | Status |
-|:-----:|-------|:------:|
-| 1 | LLM fundamentals and prompting (tokens, roles, few-shot, chain-of-thought, ReAct, streaming, evaluation basics) | ✅ Done |
-| 2 | RAG (embeddings, vector databases, chunking, LangChain, LlamaIndex) | 🔄 In progress |
-| 3 | Agents and tool use | ⏳ Planned |
-| 4 | Fine-tuning | ⏳ Planned |
-| 5 | Evaluation, guardrails and LLMOps | ⏳ Planned |
-| 6 | Deployment | ⏳ Planned |
-
----
-
-## 🎓 Education and Certifications
-
-- 🎓 **B.Tech, Computer Science Engineering**: Vishveshwarya Technical Campus, Miraj (Dr. Babasaheb Ambedkar Technological University), 2023 – 2026
-- 🎓 **Diploma in Computer Engineering**: Shree Datta Polytechnic College, Shirol (72.40%), 2021
-- 📜 **Python Programming Certification**: 100% (2023)
-- 📜 **React.js Certification**: 84.40% (2024)
-
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8b5cf6,100:22d3ee&height=3" width="100%" alt=""/>
 
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Pranav-Koli-2003&show_icons=true&hide_border=true&bg_color=0d1117&title_color=8b5cf6&icon_color=5267ed&text_color=c9d1d9" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pranav-Koli-2003&layout=compact&hide_border=true&bg_color=0d1117&title_color=8b5cf6&text_color=c9d1d9" alt="Top languages"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Pranav-Koli-2003&show_icons=true&hide_border=true&theme=tokyonight&title_color=a78bfa&icon_color=22d3ee&bg_color=0f0c29" alt="GitHub stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pranav-Koli-2003&layout=compact&hide_border=true&theme=tokyonight&title_color=a78bfa&bg_color=0f0c29" alt="Top languages"/>
+
+<img src="https://streak-stats.demolab.com?user=Pranav-Koli-2003&theme=tokyonight&hide_border=true&background=0f0c29&ring=a78bfa&fire=22d3ee&currStreakLabel=a78bfa" alt="GitHub streak" width="85%"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Pranav-Koli-2003&theme=tokyo-night&bg_color=0f0c29&color=a78bfa&line=8b5cf6&point=22d3ee&area=true&area_color=302b63&hide_border=true&custom_title=Contribution%20Graph" alt="Contribution graph" width="100%"/>
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8b5cf6,100:22d3ee&height=3" width="100%" alt=""/>
 
 ## 📫 Let's Connect
 
-I'm looking for a **Python Django Developer** role in **Pune**. If you're hiring, or want to talk about Django, React or GenAI, reach out:
+I'm looking for a **Python Django Developer** role. If you're hiring, or want to talk about Django, React or GenAI, reach out:
 
 📧 [pranavkoli9697@gmail.com](mailto:pranavkoli9697@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/pranav-koli/)
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,100:5267ed&height=100&section=footer" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=120&section=footer&animation=twinkling" width="100%" alt="footer"/>
 
 </div>
