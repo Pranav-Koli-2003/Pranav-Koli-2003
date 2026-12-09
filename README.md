@@ -1,21 +1,21 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=230&section=header&text=PRANAV%20KOLI&fontSize=58&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Python%20%C2%B7%20Django%20%C2%B7%20React%20%C2%B7%20GenAI&descSize=22&descColor=a78bfa&descAlignY=58" alt="Pranav Koli" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A2B,45:123B5D,100:146C75&height=250&section=header&text=PRANAV%20KOLI&fontSize=60&fontColor=F8FAFC&animation=fadeIn&fontAlignY=35&desc=Python%20%C2%B7%20Django%20%C2%B7%20React%20%C2%B7%20GenAI&descSize=21&descColor=67E8F9&descAlignY=58" alt="Pranav Koli" width="100%"/>
 
 <a href="https://github.com/Pranav-Koli-2003">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=700&height=45&lines=%3E+Hi%2C+I'm+Pranav+(Omy)+%F0%9F%91%8B;%3E+Python+Django+Developer;%3E+REST+APIs+secured+with+JWT;%3E+React+(Vite)+frontends;%3E+Building+LLM+apps+with+the+Gemini+API;%3E+Open+to+Python+Django+roles" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=850&color=67E8F9&center=true&vCenter=true&width=700&height=45&lines=%3E+Hi%2C+I'm+Pranav+(Omy)+%F0%9F%91%8B;%3E+Python+Django+Developer;%3E+REST+APIs+secured+with+JWT;%3E+React+(Vite)+frontends;%3E+Building+LLM+apps+with+the+Gemini+API;%3E+Open+to+Python+Django+roles" alt="Typing animation" />
 </a>
 
 <br/><br/>
 
 <a href="https://www.linkedin.com/in/pranav-koli/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:pranavkoli9697@gmail.com"><img src="https://img.shields.io/badge/Email-a78bfa?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://github.com/Pranav-Koli-2003?tab=repositories"><img src="https://img.shields.io/badge/Repositories-302b63?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
-<img src="https://komarev.com/ghpvc/?username=Pranav-Koli-2003&label=Profile%20Views&color=7c3aed&style=for-the-badge" alt="Profile views"/>
+<a href="mailto:pranavkoli9697@gmail.com"><img src="https://img.shields.io/badge/Email-0F9D8A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/Pranav-Koli-2003?tab=repositories"><img src="https://img.shields.io/badge/Repositories-164E63?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
+<img src="https://komarev.com/ghpvc/?username=Pranav-Koli-2003&label=Profile%20Views&color=0F9D8A&style=for-the-badge" alt="Profile views"/>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8b5cf6,100:22d3ee&height=3" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:14B8A6,50:38BDF8,100:6366F1&height=3" width="100%" alt=""/>
 
 ## 👨‍💻 About Me
 
@@ -37,7 +37,7 @@ status      : 🟢 Open to Python Django Developer roles
 - 🤖 I'm moving into **GenAI / LLM application engineering**: Gemini API, prompt engineering, RAG
 - 📦 I've built 4 full web applications: pharmacy billing, a college portal, a results system and an AI chat app
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8b5cf6,100:22d3ee&height=3" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:14B8A6,50:38BDF8,100:6366F1&height=3" width="100%" alt=""/>
 
 ## 🛠️ Tech Stack
 
@@ -52,18 +52,18 @@ status      : 🟢 Open to Python Django Developer roles
 | Area | Technologies |
 |------|--------------|
 | 🧠 **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
-| ⚙️ **Backend** | ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![DRF](https://img.shields.io/badge/Django_REST_Framework-A30000?style=flat-square&logo=django&logoColor=white) ![JWT](https://img.shields.io/badge/SimpleJWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) ![REST](https://img.shields.io/badge/REST_API_design-5267ed?style=flat-square) |
+| ⚙️ **Backend** | ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![DRF](https://img.shields.io/badge/Django_REST_Framework-A30000?style=flat-square&logo=django&logoColor=white) ![JWT](https://img.shields.io/badge/SimpleJWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) ![REST](https://img.shields.io/badge/REST_API_design-0F766E?style=flat-square) |
 | 🎨 **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Axios](https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
-| 🤖 **GenAI / LLM** | ![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Prompting](https://img.shields.io/badge/Few--shot_·_Chain--of--Thought_·_ReAct-302b63?style=flat-square) ![JSON](https://img.shields.io/badge/Structured_JSON_output-302b63?style=flat-square) ![Prompts](https://img.shields.io/badge/System_prompts_·_Temperature-302b63?style=flat-square) |
+| 🤖 **GenAI / LLM** | ![Gemini](https://img.shields.io/badge/Gemini_API-0F766E?style=flat-square&logo=googlegemini&logoColor=white) ![Prompting](https://img.shields.io/badge/Few--shot_·_Chain--of--Thought_·_ReAct-302b63?style=flat-square) ![JSON](https://img.shields.io/badge/Structured_JSON_output-164E63?style=flat-square) ![Prompts](https://img.shields.io/badge/System_prompts_·_Temperature-164E63?style=flat-square) |
 | 🧰 **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![Linux](https://img.shields.io/badge/Linux_(Ubuntu)-E95420?style=flat-square&logo=ubuntu&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8b5cf6,100:22d3ee&height=3" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:14B8A6,50:38BDF8,100:6366F1&height=3" width="100%" alt=""/>
 
 ## 🚀 Featured Projects
 
 <table>
 <tr>
-<td colspan="3" valign="top">
+<td colspan="3" valign="top" width="100%">
 
 ### 🤖 AskOmy AI: Full-Stack AI Chat Application ⭐
 
@@ -126,22 +126,25 @@ A result portal for students, faculty and admins.
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8b5cf6,100:22d3ee&height=3" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:14B8A6,50:38BDF8,100:6366F1&height=3" width="100%" alt=""/>
 
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Pranav-Koli-2003&show_icons=true&hide_border=true&theme=tokyonight&title_color=a78bfa&icon_color=22d3ee&bg_color=0f0c29" alt="GitHub stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pranav-Koli-2003&layout=compact&hide_border=true&theme=tokyonight&title_color=a78bfa&bg_color=0f0c29" alt="Top languages"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FPranav-Koli-2003&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&color=0F9D8A&logo=github&logoColor=white" alt="Public repos"/>
+<img src="https://img.shields.io/github/followers/Pranav-Koli-2003?label=Followers&style=for-the-badge&color=2563EB&logo=github&logoColor=white" alt="Followers"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FPranav-Koli-2003&query=%24.following&label=Following&style=for-the-badge&color=0E7490&logo=github&logoColor=white" alt="Following"/>
 
-<img src="https://streak-stats.demolab.com?user=Pranav-Koli-2003&theme=tokyonight&hide_border=true&background=0f0c29&ring=a78bfa&fire=22d3ee&currStreakLabel=a78bfa" alt="GitHub streak" width="85%"/>
+<br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Pranav-Koli-2003&theme=tokyo-night&bg_color=0f0c29&color=a78bfa&line=8b5cf6&point=22d3ee&area=true&area_color=302b63&hide_border=true&custom_title=Contribution%20Graph" alt="Contribution graph" width="100%"/>
+<img src="https://img.shields.io/github/languages/top/Pranav-Koli-2003/askomy-chat-ai-backend?label=AskOmy%20Backend&style=for-the-badge&color=2563EB&logo=python&logoColor=white" alt="Backend language"/>
+<img src="https://img.shields.io/github/languages/top/Pranav-Koli-2003/askomy-chat-ai-frontend?label=AskOmy%20Frontend&style=for-the-badge&color=0D9488&logo=react&logoColor=black" alt="Frontend language"/>
+<img src="https://img.shields.io/github/last-commit/Pranav-Koli-2003/askomy-chat-ai-backend?label=Last%20Commit&style=for-the-badge&color=0891B2" alt="Last commit"/>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8b5cf6,100:22d3ee&height=3" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:14B8A6,50:38BDF8,100:6366F1&height=3" width="100%" alt=""/>
 
 ## 📫 Let's Connect
 
@@ -151,6 +154,11 @@ I'm looking for a **Python Django Developer** role. If you're hiring, or want to
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=120&section=footer&animation=twinkling" width="100%" alt="footer"/>
+<a href="mailto:pranavkoli9697@gmail.com"><img src="https://img.shields.io/badge/Email%20Me-0F9D8A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"/></a>
+<a href="https://www.linkedin.com/in/pranav-koli/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Thanks%20for%20visiting-164E63?style=for-the-badge&logo=githubsponsors&logoColor=67E8F9" alt="Thanks for visiting"/>
 
 </div>
