@@ -17,25 +17,25 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:14B8A6,50:38BDF8,100:6366F1&height=3" width="100%" alt=""/>
 
-## 👨‍💻 About Me
+##  About Me
 
 ```bash
 pranav@koli:~$ cat about.txt
 
-name        : Pranav Koli (Omy)
-role        : Full-Stack Developer (Python / Django / React)
-education   : Computer Science Engineering graduate
-location    : Kolhapur, Maharashtra
-backend     : Django · Django REST Framework · JWT (SimpleJWT)
-frontend    : React (Vite) · Axios · React Router
-genai       : Gemini API · prompt engineering · RAG
-status      : 🟢 Open to Python Django Developer roles
+Name        : Pranav Koli (Omy)
+Role        : Full-Stack Developer (Python / Django / React)
+Education   : Computer Science Engineering graduate
+Location    : Kolhapur, Maharashtra
+Backend     : Django · Django REST Framework · JWT (SimpleJWT)
+Frontend    : React (Vite) · Axios · React Router
+Genai       : Gemini API · prompt engineering · RAG
+Status      : Open to Python Django Developer roles
 ```
 
-- 🐍 I build backend APIs with **Django** and **Django REST Framework**, secured with **JWT authentication**
-- ⚛️ I build frontends with **React (Vite)**
-- 🤖 I'm moving into **GenAI / LLM application engineering**: Gemini API, prompt engineering, RAG
-- 📦 I've built 4 full web applications: pharmacy billing, a college portal, a results system and an AI chat app
+-  I build backend APIs with **Django** and **Django REST Framework**, secured with **JWT authentication**
+- I build frontends with **React (Vite)**
+-  I'm moving into **GenAI / LLM application engineering**: Gemini API, prompt engineering, RAG
+-  I've built 4 full web applications: pharmacy billing, a college portal, a results system and an AI chat app
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:14B8A6,50:38BDF8,100:6366F1&height=3" width="100%" alt=""/>
 
@@ -51,15 +51,15 @@ status      : 🟢 Open to Python Django Developer roles
 
 | Area | Technologies |
 |------|--------------|
-| 🧠 **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
-| ⚙️ **Backend** | ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![DRF](https://img.shields.io/badge/Django_REST_Framework-A30000?style=flat-square&logo=django&logoColor=white) ![JWT](https://img.shields.io/badge/SimpleJWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) ![REST](https://img.shields.io/badge/REST_API_design-0F766E?style=flat-square) |
-| 🎨 **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Axios](https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
-| 🤖 **GenAI / LLM** | ![Gemini](https://img.shields.io/badge/Gemini_API-0F766E?style=flat-square&logo=googlegemini&logoColor=white) ![Prompting](https://img.shields.io/badge/Few--shot_·_Chain--of--Thought_·_ReAct-302b63?style=flat-square) ![JSON](https://img.shields.io/badge/Structured_JSON_output-164E63?style=flat-square) ![Prompts](https://img.shields.io/badge/System_prompts_·_Temperature-164E63?style=flat-square) |
-| 🧰 **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![Linux](https://img.shields.io/badge/Linux_(Ubuntu)-E95420?style=flat-square&logo=ubuntu&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) |
+|  **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
+|  **Backend** | ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![DRF](https://img.shields.io/badge/Django_REST_Framework-A30000?style=flat-square&logo=django&logoColor=white) ![JWT](https://img.shields.io/badge/SimpleJWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) ![REST](https://img.shields.io/badge/REST_API_design-0F766E?style=flat-square) |
+|  **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Axios](https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
+|  **GenAI / LLM** | ![Gemini](https://img.shields.io/badge/Gemini_API-0F766E?style=flat-square&logo=googlegemini&logoColor=white) ![Prompting](https://img.shields.io/badge/Few--shot_·_Chain--of--Thought_·_ReAct-302b63?style=flat-square) ![JSON](https://img.shields.io/badge/Structured_JSON_output-164E63?style=flat-square) ![Prompts](https://img.shields.io/badge/System_prompts_·_Temperature-164E63?style=flat-square) |
+|  **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![Linux](https://img.shields.io/badge/Linux_(Ubuntu)-E95420?style=flat-square&logo=ubuntu&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:14B8A6,50:38BDF8,100:6366F1&height=3" width="100%" alt=""/>
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 <table>
 <tr>
